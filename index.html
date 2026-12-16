@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Just Company — good company, no expectations. A concept for friendly, non-romantic companionship.">
+  <meta name="description" content="Just Company — good company, no expectations. Friendly, non-romantic companionship.">
   <title>Just Company — Good company. No expectations.</title>
   <style>
     :root{--ink:#1f3029;--muted:#68766e;--paper:#f7f6f1;--card:#fffefa;--green:#315b49;--line:#e2e5dc;--soft:#eaf0e9}
@@ -39,6 +39,7 @@
     .founder-mark{background:var(--soft);border-radius:22px;min-height:220px;display:grid;place-items:center;font-size:4rem;font-weight:850;letter-spacing:-.08em;color:var(--green)}
     .price{font-size:3.2rem;font-weight:850;letter-spacing:-.06em;color:var(--green);margin:10px 0}
     .price small{font-size:1rem;letter-spacing:0;color:var(--muted);font-weight:500}
+    .stripe-box{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
     .callout{background:var(--soft);padding:25px 28px;border-radius:18px;margin-top:22px}
     .callout p{margin:0;color:var(--ink)}
     .boundary-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
@@ -102,17 +103,28 @@
   <section class="section" id="pricing">
     <div class="wrap">
       <div class="section-head">
-        <div class="eyebrow">Proposed pricing</div>
+        <div class="eyebrow">Pricing</div>
         <h2>Simple, upfront pricing.</h2>
-        <p class="lead">Reservations are not currently open.</p>
+        <p class="lead">Reserve your time below after reviewing the boundaries and service area.</p>
       </div>
       <div class="card" style="max-width:520px">
-        <div class="eyebrow">Proposed introductory rate</div>
+        <div class="eyebrow">Introductory rate</div>
         <div class="price">$30 <small>/ hour</small></div>
-        <p class="body-copy">The proposed rate is for companionship time only. Any activity expenses would be discussed and agreed upon in advance.</p>
+        <p class="body-copy">This rate covers companionship time only. Any activity expenses are discussed and agreed upon in advance.</p>
+        <div class="stripe-box">
+          <script async
+            src="https://js.stripe.com/v3/buy-button.js">
+          </script>
+
+          <stripe-buy-button
+            buy-button-id="buy_btn_1UnOeJBMQj3ORr542H3yUChg"
+            publishable-key="pk_live_51UnNedBMQj3ORr545hwUY1QyYPB6f8wxrPpRJBUbLV1opDqrxjH0IUI1xZBZCfsjCeSVkNMjAfH2vbcbSEh62oAT00vBmBwAjO"
+          >
+          </stripe-buy-button>
+        </div>
       </div>
       <div class="callout">
-        <p><strong>Activity expenses:</strong> If an outing has a cost, the concept is that the customer covers the reasonable agreed costs for both people to participate, such as admission, tickets, or a meal. No expectation of luxury venues, expensive gifts, or personal perks. Costs and transportation would need to be agreed upon beforehand.</p>
+        <p><strong>Activity expenses:</strong> If an outing has a cost, the customer covers the reasonable agreed costs for both people to participate, such as admission, tickets, or a meal. No expectation of luxury venues, expensive gifts, or personal perks. Costs and transportation are agreed upon beforehand.</p>
       </div>
     </div>
   </section>
@@ -122,18 +134,18 @@
       <div class="section-head">
         <div class="eyebrow">Clear expectations</div>
         <h2>Friendly means respectful.</h2>
-        <p class="lead">The concept depends on clear boundaries and mutual comfort.</p>
+        <p class="lead">Good company depends on clear boundaries and mutual comfort.</p>
       </div>
       <div class="boundary-list">
         <div class="boundary"><strong>Non-romantic</strong><p>Not a dating, romantic, or sexual service.</p></div>
-        <div class="boundary"><strong>Public activities</strong><p>Concept outings are limited to public places and agreed activities.</p></div>
+        <div class="boundary"><strong>Public activities</strong><p>Outings are limited to public places and agreed activities.</p></div>
         <div class="boundary"><strong>Mutual respect</strong><p>Both people should feel comfortable, and either person can end an interaction if they feel uneasy.</p></div>
         <div class="boundary"><strong>Not professional care</strong><p>Not therapy, medical care, crisis support, or emergency assistance.</p></div>
-        <div class="boundary"><strong>Agree in advance</strong><p>Time, activity, costs, and transportation would need to be discussed ahead of time.</p></div>
+        <div class="boundary"><strong>Agree in advance</strong><p>Time, activity, costs, and transportation are discussed ahead of time.</p></div>
         <div class="boundary"><strong>No open-ended expectations</strong><p>The arrangement is limited to the time and activity mutually agreed upon.</p></div>
       </div>
       <div class="callout">
-        <p><strong>Proposed service area:</strong> Arizona, with the idea initially centered around the Phoenix metro area. This does not indicate current availability or a confirmed service offering.</p>
+        <p><strong>Service area:</strong> Arizona, initially centered around the Phoenix metro area.</p>
       </div>
     </div>
   </section>
