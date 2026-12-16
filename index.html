@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Just Company — good company, no expectations. A concept for friendly, non-romantic companionship.">
+  <title>Just Company — Good company. No expectations.</title>
+  <style>
+    :root{--ink:#1f3029;--muted:#68766e;--paper:#f7f6f1;--card:#fffefa;--green:#315b49;--line:#e2e5dc;--soft:#eaf0e9}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit}
+    .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{padding:22px 0;border-bottom:1px solid var(--line);background:rgba(247,246,241,.94)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-weight:800;letter-spacing:-.04em;font-size:1.3rem;text-decoration:none}
+    .brand span{color:var(--green)}
+    nav{display:flex;gap:24px;flex-wrap:wrap}
+    nav a{text-decoration:none;color:var(--muted);font-size:.92rem}
+    nav a:hover{color:var(--green)}
+    .hero{padding:100px 0 90px;display:grid;grid-template-columns:1.3fr .7fr;gap:55px;align-items:center}
+    .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:750;color:var(--green)}
+    h1{font-size:clamp(3rem,7vw,5.8rem);line-height:.99;letter-spacing:-.07em;margin:18px 0 24px;max-width:760px}
+    .hero p{font-size:1.18rem;color:var(--muted);max-width:590px}
+    .note{background:var(--soft);padding:30px;border-radius:22px}
+    .note strong{display:block;font-size:1.2rem;margin-bottom:10px}
+    .note p{font-size:.98rem;margin:0}
+    .section{padding:76px 0;border-top:1px solid var(--line)}
+    .section-head{max-width:680px;margin-bottom:34px}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.05em;margin:0 0 14px}
+    .lead{color:var(--muted);font-size:1.08rem}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+    .number{color:var(--green);font-size:.8rem;font-weight:800;letter-spacing:.12em}
+    h3{font-size:1.2rem;margin:12px 0 8px}
+    .card p,.body-copy{color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:.7fr 1.3fr;gap:55px;align-items:start}
+    .founder-mark{background:var(--soft);border-radius:22px;min-height:220px;display:grid;place-items:center;font-size:4rem;font-weight:850;letter-spacing:-.08em;color:var(--green)}
+    .price{font-size:3.2rem;font-weight:850;letter-spacing:-.06em;color:var(--green);margin:10px 0}
+    .price small{font-size:1rem;letter-spacing:0;color:var(--muted);font-weight:500}
+    .callout{background:var(--soft);padding:25px 28px;border-radius:18px;margin-top:22px}
+    .callout p{margin:0;color:var(--ink)}
+    .boundary-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .boundary{padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+    .boundary strong{display:block;margin-bottom:5px}
+    .boundary p{margin:0;color:var(--muted);font-size:.95rem}
+    footer{padding:34px 0 45px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.hero,.about{grid-template-columns:1fr}.hero{padding:70px 0}.grid{grid-template-columns:1fr}.boundary-list{grid-template-columns:1fr}nav{gap:12px}.nav{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">Just <span>Company</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#how">How it works</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#boundaries">Boundaries</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="wrap hero">
+    <div>
+      <div class="eyebrow">A simple idea</div>
+      <h1>Good company.<br>No expectations.</h1>
+      <p>Sometimes you just want someone to grab coffee with, share a meal, check out an event, or have a good conversation. That’s the idea behind Just Company.</p>
+    </div>
+    <aside class="note">
+      <strong>Just friendly company.</strong>
+      <p>A concept for relaxed, respectful, non-romantic companionship. No dating angle, no pressure, and no expectations beyond the time and activity agreed upon.</p>
+    </aside>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">The idea</div>
+        <h2>Good company can be simple.</h2>
+        <p class="lead">A little conversation or a shared activity can make an ordinary day feel less ordinary.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="number">01</div><h3>Coffee or a meal</h3><p>Meet for a casual coffee, lunch, or dinner and enjoy an easy conversation.</p></article>
+        <article class="card"><div class="number">02</div><h3>Events and outings</h3><p>Have company for a public event, local attraction, or an activity you’d rather not do alone.</p></article>
+        <article class="card"><div class="number">03</div><h3>Talk and unwind</h3><p>Share stories, talk about everyday life, or simply enjoy a change of scenery.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div class="founder-mark" aria-hidden="true">JC</div>
+      <div>
+        <div class="eyebrow">The person behind the idea</div>
+        <h2>About Just Company</h2>
+        <p class="body-copy">I’m Chandler. I’m laid-back, open-minded, and believe good conversation doesn’t need a special occasion. The idea came from noticing that sometimes people simply want someone to spend a little time with — whether that’s grabbing a bite, checking out something happening around town, or talking with someone new.</p>
+        <p class="body-copy" style="margin-top:14px">Just Company is built around keeping things comfortable, respectful, and straightforward. It’s about shared time and friendly conversation, without turning it into dating or making it something it isn’t.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Proposed pricing</div>
+        <h2>Simple, upfront pricing.</h2>
+        <p class="lead">This is an early concept, not an active offer or booking service.</p>
+      </div>
+      <div class="card" style="max-width:520px">
+        <div class="eyebrow">Proposed introductory rate</div>
+        <div class="price">$30 <small>/ hour</small></div>
+        <p class="body-copy">The proposed rate is for companionship time only. Any activity expenses would be discussed and agreed upon in advance.</p>
+      </div>
+      <div class="callout">
+        <p><strong>Activity expenses:</strong> If an outing has a cost, the concept is that the customer covers the reasonable agreed costs for both people to participate, such as admission, tickets, or a meal. No expectation of luxury venues, expensive gifts, or personal perks. Costs and transportation would need to be agreed upon beforehand.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="boundaries">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Clear expectations</div>
+        <h2>Friendly means respectful.</h2>
+        <p class="lead">The concept depends on clear boundaries and mutual comfort.</p>
+      </div>
+      <div class="boundary-list">
+        <div class="boundary"><strong>Non-romantic</strong><p>Not a dating, romantic, or sexual service.</p></div>
+        <div class="boundary"><strong>Public activities</strong><p>Concept outings are limited to public places and agreed activities.</p></div>
+        <div class="boundary"><strong>Mutual respect</strong><p>Both people should feel comfortable, and either person can end an interaction if they feel uneasy.</p></div>
+        <div class="boundary"><strong>Not professional care</strong><p>Not therapy, medical care, crisis support, or emergency assistance.</p></div>
+        <div class="boundary"><strong>Agree in advance</strong><p>Time, activity, costs, and transportation would need to be discussed ahead of time.</p></div>
+        <div class="boundary"><strong>No open-ended expectations</strong><p>The arrangement is limited to the time and activity mutually agreed upon.</p></div>
+      </div>
+      <div class="callout">
+        <p><strong>Proposed service area:</strong> Arizona, with the idea initially centered around the Phoenix metro area. This does not indicate current availability or a confirmed service offering.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap footer-row">
+    <div><strong>Just Company</strong><br>Good company. No expectations.</div>
+    <div>Concept website only · Not accepting reservations or payments.</div>
+  </div>
+</footer>
+</body>
+</html>
